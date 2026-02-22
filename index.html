@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Insurance Details</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <header class="card__header">
+          <p class="eyebrow">Travel Insurance</p>
+          <h1>Capture basic travel details</h1>
+          <p class="subtext">
+            Use this form design to collect essential information for travel insurance quotes.
+          </p>
+        </header>
+
+        <form class="insurance-form">
+          <div class="grid two-column">
+            <label>
+              Full Name
+              <input type="text" name="fullName" placeholder="e.g. Alex Morgan" />
+            </label>
+
+            <label>
+              Email Address
+              <input type="email" name="email" placeholder="e.g. alex@email.com" />
+            </label>
+          </div>
+
+          <div class="grid two-column">
+            <label>
+              Destination Country
+              <input type="text" name="destination" placeholder="e.g. Japan" />
+            </label>
+
+            <label>
+              Number of Travelers
+              <input type="number" name="travelerCount" min="1" placeholder="1" />
+            </label>
+          </div>
+
+          <div class="grid two-column">
+            <label>
+              Departure Date
+              <input type="date" name="departureDate" />
+            </label>
+
+            <label>
+              Return Date
+              <input type="date" name="returnDate" />
+            </label>
+          </div>
+
+          <label>
+            Coverage Type
+            <select name="coverageType">
+              <option value="">Select coverage</option>
+              <option value="single-trip">Single Trip</option>
+              <option value="multi-trip">Multi Trip</option>
+              <option value="family">Family Coverage</option>
+            </select>
+          </label>
+
+          <label>
+            Notes (optional)
+            <textarea
+              name="notes"
+              rows="4"
+              placeholder="Medical conditions, adventure activities, or anything else we should know."
+            ></textarea>
+          </label>
+
+          <div class="actions">
+            <button type="submit">Save Travel Details</button>
+            <button type="reset" class="button--secondary">Reset</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
